@@ -1,3 +1,5 @@
+> Часть экосистемы VRack2. Основной репозиторий: [VRack2](https://github.com/VRack2/vrack2)
+
 # vrack2-mcp
 
 MCP-устройство для платформы VRack2. Предоставляет **весь** command API платформы
